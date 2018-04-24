@@ -1,3 +1,5 @@
+These flags are all 64-bit constants in PHP. The lease significant 32 bits are internally passed to the PCRE2 engine. The PCRE2 bits are displayed here as 32-bits.
+
 The following option bits can be passed to ::compile() or ::match().
 
 | Diskerror\Pcre2\Flags\FlagsAbstract ||
@@ -9,7 +11,7 @@ The following option bits can be passed to ::compile() or ::match().
 The following option bits can be passed only to ::compile(). However, some may only affect matching (as part of the compiled REGEX data), or JIT compilation, when set.
 
 | Diskerror\Pcre2\Flags\Compile || match & JIT |
-| --- | --- | :---: |
+| --- | ---: | :---: |
 | Compile::ALLOW_EMPTY_CLASS | 0x00000001 |  |
 | Compile::ALT_BSUX | 0x00000002 |  |
 | Compile::AUTO_CALLOUT | 0x00000004 |  |
@@ -36,6 +38,7 @@ The following option bits can be passed only to ::compile(). However, some may o
 | Compile::USE_OFFSET_LIMIT | 0x00800000 | • |
 | Compile::EXTENDED_MORE | 0x01000000 |  |
 | Compile::LITERAL | 0x02000000 |  |
+| Compile::JIT | 0x0000000100000000 | • |
 
 These are for Matcher class methods. Note that ::ANCHORED and ::NO_UTF_CHECK can also be passed to these functions.
 
