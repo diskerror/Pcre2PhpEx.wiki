@@ -1,1 +1,1 @@
-Welcome to the Pcre2PhpEx wiki!
+Source code and information for PCRE2: http://www.pcre.org/current/doc/html/
