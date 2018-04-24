@@ -6,9 +6,9 @@ The following option bits can be passed to ::compile() or ::match().
 | ::NO_UTF_CHECK | 0x40000000 |
 | ::ENDANCHORED | 0x20000000 |
 
-The following option bits can be passed only to ::compile(). However, they may only affect matching (as part of the compiled REGEX data), or JIT compilation, when set.
+The following option bits can be passed only to ::compile(). However, some may only affect matching (as part of the compiled REGEX data), or JIT compilation, when set.
 
-| Diskerror\Pcre2\Flags\Compile || JIT |
+| Diskerror\Pcre2\Flags\Compile || match & JIT |
 | --- | --- | :---: |
 | Compile::ALLOW_EMPTY_CLASS | 0x00000001 |  |
 | Compile::ALT_BSUX | 0x00000002 |  |
