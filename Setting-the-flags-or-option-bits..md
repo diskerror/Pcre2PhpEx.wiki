@@ -19,7 +19,7 @@ The following option bits can be passed only to ::compile(). However, they may o
 | Compile::DUPNAMES | 0x00000040 |  |
 | Compile::EXTENDED | 0x00000080 |  |
 | Compile::FIRSTLINE | 0x00000100 | • |
-| Compile::MATCH_UNSET_BACKREF | 0x00000200 | • |
+| Compile::MATCH_UNSET_BACKREF | 0x00000200 |  |
 | Compile::MULTILINE | 0x00000400 |  |
 | Compile::NEVER_UCP | 0x00000800 |  |
 | Compile::NEVER_UTF | 0x00001000 |  |
@@ -27,9 +27,9 @@ The following option bits can be passed only to ::compile(). However, they may o
 | Compile::NO_AUTO_POSSESS | 0x00004000 |  |
 | Compile::NO_DOTSTAR_ANCHOR | 0x00008000 |  |
 | Compile::NO_START_OPTIMIZE | 0x00010000 | • |
-| Compile::UCP | 0x00020000 | • |
+| Compile::UCP | 0x00020000 |  |
 | Compile::UNGREEDY | 0x00040000 |  |
-| Compile::UTF | 0x00080000 | • |
+| Compile::UTF | 0x00080000 |  |
 | Compile::NEVER_BACKSLASH_C | 0x00100000 |  |
 | Compile::ALT_CIRCUMFLEX | 0x00200000 | • |
 | Compile::ALT_VERBNAMES | 0x00400000 |  |
