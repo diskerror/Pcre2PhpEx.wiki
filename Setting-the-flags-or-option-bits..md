@@ -6,9 +6,7 @@ The following option bits can be passed to ::compile() or ::match().
 | ::NO_UTF_CHECK | 0x40000000 |
 | ::ENDANCHORED | 0x20000000 |
 
-The following option bits can be passed only to ::compile(). However,
-they may affect compilation, JIT compilation, and/or interpretive execution.
-The following tags indicate which:
+The following option bits can be passed only to ::compile(). However, they may affect JIT compilation, when set.
 
 | Diskerror\Pcre2\Flags\Compile || JIT |
 | --- | --- | :---: |
@@ -39,9 +37,7 @@ The following tags indicate which:
 | Compile::EXTENDED_MORE | 0x01000000 |  |
 | Compile::LITERAL | 0x02000000 |  |
 
-These are for ::match() and JIT match. Note
-that ::ANCHORED and ::NO_UTF_CHECK can also be passed to these
-functions.
+These are for Matcher class methods. Note that ::ANCHORED and ::NO_UTF_CHECK can also be passed to these functions.
 
 | Diskerror\Pcre2\Flags\Match ||
 | --- | --- |
